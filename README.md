@@ -1,2 +1,2 @@
 # databricks-fde-interview-preparation
-This repository will help candidate to prepare for databricks interview preparation
+Databricks Forward Deployed Engineer Interview : https://tobiweissmann.gumroad.com/l/wdfxk
